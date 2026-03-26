@@ -1,0 +1,135 @@
+.create-test-page {
+  max-width: 900px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem 2.5rem 2.5rem 2.5rem;
+}
+.create-test-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+.create-test-form label {
+  font-weight: 500;
+  margin-top: 1.2em;
+  display: block;
+}
+.create-test-form input,
+.create-test-form select {
+  width: 100%;
+  padding: 0.7em;
+  margin-top: 0.3em;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1em;
+  margin-bottom: 0.7em;
+}
+.scenario-section {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  margin-bottom: 1.2em;
+}
+.scenario-header {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin-bottom: 0.7em;
+}
+.scenario-steps {
+  margin-left: 1.5em;
+}
+.step-row {
+  display: flex;
+  align-items: center;
+  gap: 0.7em;
+  margin-bottom: 0.5em;
+}
+.step-input {
+  flex: 1;
+  padding: 0.5em;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+.add-btn, .remove-btn, .delete-btn {
+  background: #7b5cff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.3em 1em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.add-btn:hover, .remove-btn:hover, .delete-btn:hover {
+  background: #5b21b6;
+}
+.delete-btn {
+  background: #f87171;
+}
+.delete-btn:hover {
+  background: #b91c1c;
+}
+.form-actions {
+  display: flex;
+  gap: 1.2em;
+  margin-top: 1.5em;
+}
+.generate-btn {
+  background: linear-gradient(90deg, #7b5cff 0%, #5df6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.generate-btn:hover {
+  background: #7b5cff;
+}
+.save-btn {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+}
+.save-btn:hover {
+  background: #059669;
+}
+.clear-btn {
+  background: #e5e7eb;
+  color: #444;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+}
+.clear-btn:hover {
+  background: #d1d5db;
+}
+.generated-test-section {
+  background: #f1f5f9;
+  border: 1px dashed #7b5cff;
+  border-radius: 8px;
+  margin-top: 2em;
+  padding: 1.5em;
+}
+.generated-test-code {
+  background: #22223b;
+  color: #fff;
+  border-radius: 8px;
+  padding: 1em;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  margin-bottom: 1em;
+  overflow-x: auto;
+}

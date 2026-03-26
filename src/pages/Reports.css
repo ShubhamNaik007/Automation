@@ -1,0 +1,64 @@
+.reports-page {
+  max-width: 1100px;
+  margin: 2rem auto;
+  padding: 1rem 2rem;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.reports-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+}
+.search-bar {
+  display: flex;
+  gap: 1em;
+  margin-bottom: 1.5em;
+}
+.search-bar input, .search-bar select {
+  padding: 0.5em 1em;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 1em;
+}
+.reports-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5em;
+}
+.reports-table th, .reports-table td {
+  padding: 0.8em 1em;
+  border-bottom: 1px solid #e5e7eb;
+  text-align: left;
+}
+.reports-table th {
+  background: #f3f4f6;
+  font-weight: 600;
+}
+.status-pass {
+  color: #10b981;
+  font-weight: bold;
+}
+.status-fail {
+  color: #ef4444;
+  font-weight: bold;
+}
+.status-running {
+  color: #6366f1;
+  font-weight: bold;
+}
+.details-btn {
+  background: #7b5cff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4em 1.2em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.details-btn:hover {
+  background: #5b21b6;
+}

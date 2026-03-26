@@ -1,0 +1,48 @@
+.generated-test-section {
+  background: #f1f5f9;
+  border: 1px dashed #7b5cff;
+  border-radius: 8px;
+  margin-top: 2em;
+  padding: 1.5em;
+}
+.generated-test-code {
+  background: #22223b;
+  color: #fff;
+  border-radius: 8px;
+  padding: 1em;
+  font-family: 'Fira Mono', 'Consolas', monospace;
+  margin-bottom: 1em;
+  overflow-x: auto;
+}
+.form-actions {
+  display: flex;
+  gap: 1.2em;
+  margin-top: 1.5em;
+}
+.save-btn {
+  background: #10b981;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+}
+.save-btn:hover {
+  background: #059669;
+}
+.generate-btn {
+  background: linear-gradient(90deg, #7b5cff 0%, #5df6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.generate-btn:hover {
+  background: #7b5cff;
+}

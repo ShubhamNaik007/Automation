@@ -1,0 +1,71 @@
+.create-project-page {
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  padding: 2rem 2.5rem 2.5rem 2.5rem;
+}
+.create-project-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+}
+.create-project-form label {
+  font-weight: 500;
+  margin-top: 1.2em;
+  display: block;
+}
+.create-project-form input,
+.create-project-form select,
+.create-project-form textarea {
+  width: 100%;
+  padding: 0.7em;
+  margin-top: 0.3em;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-size: 1em;
+  margin-bottom: 0.7em;
+}
+.create-project-form textarea {
+  min-height: 70px;
+  resize: vertical;
+}
+.form-section {
+  background: #f8fafc;
+  border-radius: 8px;
+  padding: 1em 1.2em;
+  margin-bottom: 1.2em;
+}
+.form-actions {
+  display: flex;
+  gap: 1.2em;
+  margin-top: 1.5em;
+}
+.create-btn {
+  background: linear-gradient(90deg, #7b5cff 0%, #5df6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.create-btn:hover {
+  background: #7b5cff;
+}
+.cancel-btn {
+  background: #e5e7eb;
+  color: #444;
+  border: none;
+  border-radius: 8px;
+  padding: 0.7em 2em;
+  font-size: 1.1em;
+  font-weight: 500;
+  cursor: pointer;
+}
+.cancel-btn:hover {
+  background: #d1d5db;
+}

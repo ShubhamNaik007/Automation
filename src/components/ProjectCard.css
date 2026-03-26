@@ -1,0 +1,109 @@
+.project-card {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+  width: 320px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.project-header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.project-icon {
+  font-size: 2rem;
+  background: #f5f5f5;
+  border-radius: 8px;
+  padding: 0.5rem;
+}
+.project-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+.project-url {
+  color: #888;
+  font-size: 0.95rem;
+}
+.project-labels {
+  display: flex;
+  gap: 0.5rem;
+}
+.label {
+  background: #e0e7ff;
+  color: #5b21b6;
+  border-radius: 6px;
+  padding: 0.2em 0.7em;
+  font-size: 0.85em;
+  font-weight: 500;
+}
+.label.active {
+  background: #d1fae5;
+  color: #047857;
+}
+.label.role {
+  background: #f3e8ff;
+  color: #7c3aed;
+}
+.project-team {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+.team-label {
+  font-size: 0.9em;
+  color: #888;
+  margin-right: 0.3em;
+}
+.team-avatar {
+  background: #ede9fe;
+  color: #7c3aed;
+  border-radius: 50%;
+  padding: 0.2em 0.6em;
+  font-weight: bold;
+  font-size: 0.95em;
+}
+.team-more {
+  color: #888;
+  font-size: 0.9em;
+}
+.project-stats {
+  display: flex;
+  gap: 2.5rem;
+  font-size: 0.95em;
+  color: #444;
+}
+.stat-number {
+  font-weight: bold;
+  color: #7b5cff;
+  margin-right: 0.2em;
+}
+.project-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+.open-btn, .manage-btn {
+  background: #7b5cff;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.4em 1.2em;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.open-btn:hover, .manage-btn:hover {
+  background: #5b21b6;
+}
+.manage-btn {
+  background: #e5e7eb;
+  color: #444;
+}
+.manage-btn:hover {
+  background: #d1d5db;
+}
